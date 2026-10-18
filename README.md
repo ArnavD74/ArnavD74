@@ -44,7 +44,7 @@ Leopold FC660C w/ custom plate, RS-45g domes, silencing rings<br></i>
 <b>primary mice:</b><br>
 <i>G-Wolves Fenrir Asym 8K</i><br>
 <i>Finalmouse UltralightX</i><br>
-<b>mousepad:</b> <i>Artisan Hayate-Otsu V2 XSoft</i>
+<b>mousepad:</b> <i>Artisan Hien Soft</i>
 </sub></p>
 
 <br>
