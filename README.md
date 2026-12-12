@@ -29,32 +29,7 @@ https://dashaputra.net
 </table>
 <br>
 
-<!-- === Peripherals === -->
 <div align="center">
-<div align="center">
-
-## input prefs
-</div>
-<p align="center"><sub>
-<b>primary keyboards:</b><br>
-<i>Cannonkeys Brutal 65 V2, Keygeek Su Color V2 switches, GMK Shashin<br>
-Meletrix Zoom65, 67g Zilent switches, GMK Striker<br>
-Leopold FC660C w/ custom plate, RS-45g domes, silencing rings<br></i>
-<br>
-<b>primary mice:</b><br>
-<i>G-Wolves Fen Max Asym 8K</i><br>
-<i>Finalmouse UltralightX</i><br>
-<b>mousepad:</b> <i>Artisan Hien Soft</i>
-</sub></p>
-
-<br>
-
-## ⚠️🐈⚠️
-<div align="center">
-<img src="https://i.imgur.com/5dOENhx.png" width="60%" style="border-radius: 15px;" alt="My Cat">
-</div>
-
-<br>
 
 ## status
 
@@ -70,6 +45,32 @@ working around data, machine learning, MLOps
 
 **Center Director at Code Ninjas Bridgewater**  
 leading technical education initiatives and curriculum development
+
+<br>
+
+## ⚠️🐈⚠️
+<div align="center">
+<img src="https://i.imgur.com/5dOENhx.png" width="60%" style="border-radius: 15px;" alt="My Cat">
+</div>
+
+<br>
+
+<!-- === Peripherals === -->
+<div align="center">
+
+## input prefs
+</div>
+<p align="center"><sub>
+<b>primary keyboards:</b><br>
+<i>Cannonkeys Brutal 65 V2, Keygeek Su Color V2 switches, GMK Shashin<br>
+Meletrix Zoom65, 67g Zilent switches, GMK Striker<br>
+Leopold FC660C w/ custom plate, RS-45g domes, silencing rings<br></i>
+<br>
+<b>primary mice:</b><br>
+<i>G-Wolves Fen Max Asym 8K</i><br>
+<i>Finalmouse UltralightX</i><br>
+<b>mousepad:</b> <i>Artisan Hien Soft</i>
+</sub></p>
 
 <br>
 
