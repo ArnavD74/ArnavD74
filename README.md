@@ -22,7 +22,7 @@ https://dashaputra.net
 <td width="33%">
   
 ### home lab
-<img src="https://i.imgur.com/8f3TZKs.png" width="100%" alt="Ubuntu Server Lab Environment">  
+<img src="https://i.imgur.com/iVWs1SV.png" width="100%" alt="Ubuntu Server Lab Environment">  
 </td>
 
 </tr>
@@ -42,7 +42,7 @@ Meletrix Zoom65, 67g Zilent switches, GMK Striker<br>
 Leopold FC660C w/ custom plate, RS-45g domes, silencing rings<br></i>
 <br>
 <b>primary mice:</b><br>
-<i>G-Wolves Fenrir Asym 8K</i><br>
+<i>G-Wolves Fen Max Asym 8K</i><br>
 <i>Finalmouse UltralightX</i><br>
 <b>mousepad:</b> <i>Artisan Hien Soft</i>
 </sub></p>
@@ -56,19 +56,17 @@ Leopold FC660C w/ custom plate, RS-45g domes, silencing rings<br></i>
 
 <br>
 
-## current projects
+## status
 
 **Data Science @ AmTrust Financial**  
-working around data and MLops
-
-**Software @ Stealth AI Healthcare Startup**  
-building cloud-native infra and web apps for healthcare automation
+working around data, machine learning, MLOps
 
 **Freelance Solutions Architect**  
-• designing e2e analytics platform for ML-powered content generation  
-• architecting ECM software with LLM-powered document retrieval  
+• next-gen ECM software for regulated industries  
+• cloud-native infra and web apps for healthcare automation  
+• e2e analytics platform for ML-powered content generation  
 • ship and maintain a serverless micro-saas web app  
-<i>\+ more freelance clients</i>
+<i>\+ more clients</i>
 
 **Center Director at Code Ninjas Bridgewater**  
 leading technical education initiatives and curriculum development
